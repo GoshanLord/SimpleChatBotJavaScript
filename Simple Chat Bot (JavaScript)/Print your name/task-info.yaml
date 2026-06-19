@@ -1,0 +1,21 @@
+type: remote_edu
+files:
+  - name: main.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/221/stages/1108/implement#comment
+check_profile: hyperskill_node_javascript
+status: Failed
+feedback:
+  message: "Wrong answer in test #1\n\nYou should output exactly 2 lines!\nLines found:\
+    \ 6Your output:\nHello! My name is Aid.\nI was created in 2020.\nPlease, remind\
+    \ me your name.\nWhat a great name you have, !\nLet me guess your age.\nEnter\
+    \ remainders pf dividing your age by 3, 5 and 7.\n\nPlease find below the output\
+    \ of your program during this failed test.\nNote that the '>' character indicates\
+    \ the beginning of the input line.\n\n---\n\nHello! My name is Aid.\nI was created\
+    \ in 2020.\nPlease, remind me your name.\n> \nWhat a great name you have, !\n\
+    Let me guess your age.\nEnter remainders pf dividing your age by 3, 5 and 7."
+  time: "Fri, 19 Jun 2026 14:30:48 UTC"
+record: -1

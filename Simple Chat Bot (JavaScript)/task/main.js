@@ -1,0 +1,39 @@
+const input = require('sync-input');
+
+console.log("Hello! My name is Aid.");
+console.log("I was created in 2020.");
+console.log("Please, remind me your name.");
+
+const yourName = input();
+
+console.log(`What a great name you have, ${yourName}!`);
+console.log("Let me guess your age.");
+console.log("Enter remainders pf dividing your age by 3, 5 and 7.")
+const remainder3 = input();
+const remainder5 = input();
+const remainder7 = input();
+const age = (remainder3 * 70 + remainder5 * 21 + remainder7 * 15) % 105;
+console.log(`Your age is ${age}; that's a good time to start programming!`);
+console.log("Now I will prove to you that I can count to any number you want.");
+const count = input();
+for (let i = 0; i <= count; i++) {
+    console.log(`${i} !`);
+}
+console.log("Completed, have a nice day!")
+console.log("Let's test your programming knowledge.");
+console.log("Why do we use methods?");
+console.log("1. To repeat a statement multiple times.");
+console.log("2. To decompose a program into several small subroutines.");
+console.log("3. To determine the execution time of a program.");
+console.log("4. To interrupt the execution of a program.");
+
+function guess() {
+    let answer = Number(input());
+    if (answer === 2) {
+        console.log("Congratulations, have a nice day!");
+    } else {
+        console.log("Please,try again.");
+        guess()
+    }
+}
+guess();
